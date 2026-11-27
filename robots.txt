@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://neal786y.github.io/ankoo-website/sitemap.xml
