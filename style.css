@@ -46,6 +46,8 @@ p { margin: 0 0 1em; }
 .btn-play { background: var(--grape); color: #fff; box-shadow: 0 5px 0 var(--grape-dark); }
 .btn-play:hover { transform: translateY(-1px); box-shadow: 0 6px 0 var(--grape-dark); }
 .btn-play:active { transform: translateY(3px); box-shadow: 0 2px 0 var(--grape-dark); }
+.btn-play.btn-pending { cursor: default; }
+.btn-play.btn-pending:hover, .btn-play.btn-pending:active { transform: none; box-shadow: 0 5px 0 var(--grape-dark); }
 .btn-soon { background: transparent; color: var(--ink-soft); border: 2px dashed rgba(43, 35, 80, .3); cursor: default; }
 
 /* Hero */
