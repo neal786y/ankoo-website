@@ -142,3 +142,4 @@ section { padding: 72px 0; }
 .not-found img { width: 120px; margin: 0 auto 20px; border-radius: 28px; }
 .dot.sun { background: var(--sun); } .dot.sky { background: var(--sky); } .dot.coral { background: var(--coral); }
 @media (min-width: 1040px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(6, 1fr); overflow: visible; } }
+.not-found .btns { justify-content: center; }
