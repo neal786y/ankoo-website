@@ -193,13 +193,10 @@ section { padding: 88px 0; }
 .not-found .badges { justify-content: center; margin: 24px 0; }
 @media (max-width: 420px) { .badge img { height: 48px; } .badges { gap: 10px; } }
 
-/* Small store badges in the header; inside the menu on narrow phones */
-.hbadges { display: flex; gap: 8px; align-items: center; }
-.hbadges .badge img { height: 36px; }
-.mbadges { display: none; gap: 8px; padding: 10px 6px 4px; border-top: 1px solid var(--line); margin-top: 6px; }
-.mbadges .badge { padding: 0; }
-.mbadges .badge img { height: 40px; }
-@media (max-width: 900px) { .menu { margin-left: 12px; } .hbadges { margin-left: auto; } }
-@media (max-width: 600px) { .hbadges { display: none; } .menu { margin-left: auto; } .mbadges { display: flex; } }
-.mbadges .badge { flex: none; }
-.menu nav { min-width: 280px; }
+/* Small store icons in the header (every page): rounded squares straight to each store */
+.hicons { display: flex; gap: 8px; align-items: center; }
+.sicon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 13px; background: #000; transition: transform .15s; }
+.sicon:hover { transform: translateY(-1px); }
+.sicon svg { width: 22px; height: 22px; }
+.top nav.links + .hicons { margin-left: 8px; }
+@media (max-width: 900px) { .top nav.links + .hicons { margin-left: auto; } .menu { margin-left: 8px; } }
