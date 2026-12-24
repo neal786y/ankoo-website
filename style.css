@@ -192,3 +192,14 @@ section { padding: 88px 0; }
 .not-found p { margin: 0 auto 1em; max-width: 34em; }
 .not-found .badges { justify-content: center; margin: 24px 0; }
 @media (max-width: 420px) { .badge img { height: 48px; } .badges { gap: 10px; } }
+
+/* Small store badges in the header; inside the menu on narrow phones */
+.hbadges { display: flex; gap: 8px; align-items: center; }
+.hbadges .badge img { height: 36px; }
+.mbadges { display: none; gap: 8px; padding: 10px 6px 4px; border-top: 1px solid var(--line); margin-top: 6px; }
+.mbadges .badge { padding: 0; }
+.mbadges .badge img { height: 40px; }
+@media (max-width: 900px) { .menu { margin-left: 12px; } .hbadges { margin-left: auto; } }
+@media (max-width: 600px) { .hbadges { display: none; } .menu { margin-left: auto; } .mbadges { display: flex; } }
+.mbadges .badge { flex: none; }
+.menu nav { min-width: 280px; }
