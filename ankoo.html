@@ -6,7 +6,7 @@
 <!-- Smart link for shared cards, QR codes and invites (app TRD 9A.3, BR-SHR-07): Android goes to Google Play with the
      share's campaign tag, iPhone/iPad to the App Store once it is live, computers see both. No cookies, no analytics;
      the only script is the inline one below, allowed by its hash. -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'sha256-u8fkk7q1bx4zv+b7RJXiSYMedjskeZQTCzZgT1RaRPk='; base-uri 'self'; form-action 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; script-src 'sha256-bUz00wLf3DemOjsAsKTSl1W3/kb3XQnlorjwuWDvixo='; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#6C4AD8">
@@ -38,7 +38,7 @@
 </div></footer>
 <script>(function () {
   var src = new URLSearchParams(location.search).get('src');
-  if (['achievement', 'weekly', 'invite'].indexOf(src) < 0) src = 'share';
+  if (['achievement', 'weekly', 'invite', 'print'].indexOf(src) < 0) src = 'share';
   var play = 'https://play.google.com/store/apps/details?id=com.neal786y.ankoo' +
     '&referrer=utm_source%3Dshare%26utm_medium%3D' + src;
   var appStoreId = '6844130553'; // App Store, live 14 Dec 2026 (TRD 9A.3)
